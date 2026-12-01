@@ -8,7 +8,7 @@ title: Sudoku Mind · Privacidad / Privacy
 
 # Política de privacidad — Sudoku Mind
 
-*Última actualización: 30/10/2026*
+*Última actualización: 30/11/2026*
 
 ## 1. Responsable
 
@@ -21,7 +21,7 @@ Esta política explica qué datos se recogen, para qué y qué derechos tienes.
 - La app no pide registro, correo ni contraseña. Al abrirla por primera vez se crea una **cuenta anónima**.
 - Puedes **vincularla a tu cuenta de Google** para no perder tu progreso si cambias de teléfono.
 - Tu progreso se guarda en el teléfono y se copia en nuestros servidores (Supabase) para que no lo pierdas.
-- La app usa analítica y diagnóstico de fallos (Google Analytics for Firebase y Firebase Crashlytics), parámetros remotos (Firebase Remote Config) y publicidad (Google AdMob).
+- La app usa analítica y diagnóstico de fallos (Google Analytics for Firebase y Firebase Crashlytics), parámetros remotos (Firebase Remote Config) y publicidad (servida a través de Unity LevelPlay, con Unity Ads y Google AdMob como redes publicitarias).
 - En el modo **Competir** (duelos y ligas semanales), tu alias, tu país y tus resultados son visibles para otros jugadores.
 - **No vendemos datos personales.**
 
@@ -46,9 +46,14 @@ Esta política explica qué datos se recogen, para qué y qué derechos tienes.
   - Cuando la app se cierra de forma inesperada, envía un informe con la traza del error, el modelo del dispositivo, la versión del sistema y de la app, la hora y un identificador de instalación que genera el SDK.
   - **No incluye nada que te identifique**, y se envía siempre para poder corregir errores.
 - **Firebase Remote Config:** descarga los parámetros de la app, como precios del juego o qué funciones están activas. Usa un identificador de instalación que genera el SDK.
-- **Google AdMob:** publicidad.
+- **Unity LevelPlay:** mediación publicitaria.
+  - Decide qué red muestra cada anuncio. Igual que las redes, recibe el identificador de publicidad del dispositivo, la dirección IP (de la que se deduce una ubicación aproximada), datos del dispositivo (modelo, sistema e idioma) y datos de interacción con los anuncios.
+  - En el Espacio Económico Europeo y el Reino Unido, la app te pide consentimiento (a través de la plataforma UMP de Google) antes de mostrar anuncios personalizados y pasa tu elección a LevelPlay. Sin consentimiento, los anuncios no son personalizados.
+  - Ver la [Política de privacidad para jugadores y usuarios de apps de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+- **Unity Ads:** red publicitaria que se usa a través de LevelPlay.
+  - Puede recoger el identificador de publicidad del dispositivo, la dirección IP, datos del dispositivo y datos de interacción con los anuncios, según la [Política de privacidad para jugadores y usuarios de apps de Unity](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+- **Google AdMob:** red publicitaria que se usa a través de LevelPlay; la tarjeta de anuncio de Hoy y Competir la sirve directamente.
   - Puede recoger el identificador de publicidad del dispositivo, una ubicación aproximada a partir de la dirección IP y datos de interacción con los anuncios, según la [Política de privacidad de Google](https://policies.google.com/privacy).
-  - En el Espacio Económico Europeo y el Reino Unido, la app te pide consentimiento (a través de la plataforma UMP de Google) antes de mostrar anuncios personalizados. Sin consentimiento, los anuncios no son personalizados.
 - **Inicio de sesión con Google:** solo si vinculas tu cuenta. Google nos confirma tu identidad y tu correo.
 
 ## 5. Para qué usamos los datos
@@ -68,7 +73,7 @@ Nombre real, teléfono, contactos, fotos, micrófono, ubicación precisa ni dato
 
 ## 7. Tus opciones
 
-- **Publicidad:** puedes cambiar tu elección de anuncios personalizados desde las opciones de privacidad de la app (si se te ofrecieron) o desde los ajustes de tu dispositivo y de [Google](https://adssettings.google.com). Puedes restablecer o eliminar tu identificador de publicidad desde los ajustes del dispositivo.
+- **Publicidad:** puedes cambiar tu elección de anuncios personalizados desde las opciones de privacidad de la app (si se te ofrecieron) o desde los ajustes de tu dispositivo y de [Google](https://adssettings.google.com), y rechazar los anuncios personalizados de Unity Ads desde el icono de privacidad que aparece en sus anuncios. Puedes restablecer o eliminar tu identificador de publicidad desde los ajustes del dispositivo.
 - **Analítica:** se desactiva en **Ajustes › Privacidad › Compartir datos de uso**.
 - **Notificaciones:** son locales, no salen del teléfono, y puedes desactivarlas en Ajustes o en los del sistema.
 - **Tus derechos:** puedes pedir acceso, rectificación, cancelación u oposición al tratamiento de tus datos (derechos ARCO, y los equivalentes del RGPD) escribiendo a **sudokumind@bresastudio.com**. Atendemos cada solicitud en un plazo máximo de 30 días.
@@ -83,7 +88,7 @@ Nombre real, teléfono, contactos, fotos, micrófono, ubicación precisa ni dato
 
 ## 9. Transferencias internacionales
 
-Nuestros proveedores (Supabase y Google) pueden tratar datos fuera de tu país, principalmente en Estados Unidos, con las garantías que ofrecen en sus propias políticas.
+Nuestros proveedores (Supabase, Google y Unity) pueden tratar datos fuera de tu país, principalmente en Estados Unidos, con las garantías que ofrecen en sus propias políticas.
 
 <a id="borrar-tu-cuenta"></a>
 
@@ -114,7 +119,7 @@ Atendemos cada solicitud en un plazo máximo de 30 días y te confirmamos el bor
 
 **Qué no se borra:**
 - Los datos de analítica y de fallos, que no van asociados a tu cuenta. Se eliminan solos según los plazos del punto 8.
-- Los datos de publicidad que trata Google AdMob, que puedes gestionar desde tu cuenta de Google y los ajustes de anuncios de tu teléfono.
+- Los datos de publicidad que tratan Unity (LevelPlay y Unity Ads) y Google AdMob, que puedes gestionar desde los ajustes de anuncios de tu teléfono, el icono de privacidad de los anuncios de Unity y tu cuenta de Google.
 
 ## 11. Menores
 
@@ -137,7 +142,7 @@ Bresa Studio — **sudokumind@bresastudio.com** — para dudas, solicitudes de a
 
 # Privacy Policy — Sudoku Mind
 
-*Last updated: 10/30/2026*
+*Last updated: 11/30/2026*
 
 ## 1. Data controller
 
@@ -150,7 +155,7 @@ This policy explains what data is collected, why, and what rights you have.
 - The app asks for no registration, email or password. An **anonymous account** is created the first time you open it.
 - You can **link it to your Google account** so you don't lose your progress if you change phones.
 - Your progress is stored on your phone and copied to our servers (Supabase) so you don't lose it.
-- The app uses analytics and crash reporting (Google Analytics for Firebase and Firebase Crashlytics), remote parameters (Firebase Remote Config) and advertising (Google AdMob).
+- The app uses analytics and crash reporting (Google Analytics for Firebase and Firebase Crashlytics), remote parameters (Firebase Remote Config) and advertising (served through Unity LevelPlay, with Unity Ads and Google AdMob as ad networks).
 - In **Compete** mode (duels and weekly leagues), your alias, your country and your results are visible to other players.
 - **We do not sell personal data.**
 
@@ -175,9 +180,14 @@ This policy explains what data is collected, why, and what rights you have.
   - When the app stops unexpectedly, it sends a report with the error trace, the device model, the system and app versions, the time and an installation identifier generated by the SDK.
   - **It contains nothing that identifies you**, and it is always sent so we can fix errors.
 - **Firebase Remote Config:** downloads the app's parameters, such as in-game prices or which features are on. It uses an installation identifier generated by the SDK.
-- **Google AdMob:** advertising.
+- **Unity LevelPlay:** ad mediation.
+  - It decides which network shows each ad. Like the networks, it receives your device's advertising identifier, your IP address (from which an approximate location is derived), device information (model, system and language) and ad interaction data.
+  - In the European Economic Area and the United Kingdom, the app asks for your consent (through Google's UMP platform) before showing personalized ads and passes your choice to LevelPlay. Without consent, ads are not personalized.
+  - See Unity's [Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+- **Unity Ads:** ad network used through LevelPlay.
+  - It may collect your device's advertising identifier, your IP address, device information and ad interaction data, per Unity's [Game Player and App User Privacy Policy](https://unity.com/legal/game-player-and-app-user-privacy-policy).
+- **Google AdMob:** ad network used through LevelPlay; the ad card in Today and Compete is served by it directly.
   - It may collect your device's advertising identifier, an approximate location derived from your IP address and ad interaction data, per Google's [Privacy Policy](https://policies.google.com/privacy).
-  - In the European Economic Area and the United Kingdom, the app asks for your consent (through Google's UMP platform) before showing personalized ads. Without consent, ads are not personalized.
 - **Sign in with Google:** only if you link your account. Google confirms your identity and your email to us.
 
 ## 5. How we use data
@@ -197,7 +207,7 @@ Real name, phone number, contacts, photos, microphone, precise location or finan
 
 ## 7. Your choices
 
-- **Advertising:** you can change your personalized-ads choice from the app's privacy options (if you were offered them) or from your device settings and [Google](https://adssettings.google.com). You can reset or delete your advertising identifier from your device settings.
+- **Advertising:** you can change your personalized-ads choice from the app's privacy options (if you were offered them) or from your device settings and [Google](https://adssettings.google.com), and opt out of personalized Unity Ads through the privacy icon shown on its ads. You can reset or delete your advertising identifier from your device settings.
 - **Analytics:** turn it off in **Settings › Privacy › Share usage data**.
 - **Notifications:** they are local, never leave your phone, and you can turn them off in Settings or in your system settings.
 - **Your rights:** you can request access, rectification, deletion or objection to the processing of your data (ARCO rights, and the equivalent GDPR rights) by writing to **sudokumind@bresastudio.com**. We handle every request within 30 days at most.
@@ -212,7 +222,7 @@ Real name, phone number, contacts, photos, microphone, precise location or finan
 
 ## 9. International transfers
 
-Our providers (Supabase and Google) may process data outside your country, mainly in the United States, under the safeguards described in their own policies.
+Our providers (Supabase, Google and Unity) may process data outside your country, mainly in the United States, under the safeguards described in their own policies.
 
 <a id="delete-your-account"></a>
 
@@ -243,7 +253,7 @@ We handle every request within 30 days at most and confirm the deletion by reply
 
 **What is not deleted:**
 - Analytics and crash data, which are not tied to your account. They expire on their own per the periods in section 8.
-- Advertising data processed by Google AdMob, which you can manage from your Google account and your phone's ad settings.
+- Advertising data processed by Unity (LevelPlay and Unity Ads) and Google AdMob, which you can manage from your phone's ad settings, the privacy icon on Unity's ads and your Google account.
 
 ## 11. Children
 
